@@ -18,6 +18,7 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-baekkayoung.github.io-12B886?style=flat-square&labelColor=111315)](https://baekkayoung.github.io/)
 [![Blog](https://img.shields.io/badge/Blog-baek--zero.tistory.com-12B886?style=flat-square&labelColor=111315)](https://baek-zero.tistory.com/)
+[![Notes](https://img.shields.io/badge/Notes-AWS%20DevOps%20%EC%88%98%EC%97%85%20%ED%95%84%EA%B8%B0-12B886?style=flat-square&logo=notion&logoColor=white&labelColor=111315)](https://www.notion.so/4386b4bb87dd81b3986cedd954fd82fe)
 [![Email](https://img.shields.io/badge/Email-dev.baekky@gmail.com-12B886?style=flat-square&labelColor=111315)](mailto:dev.baekky@gmail.com)
 
 <br>
@@ -129,6 +130,14 @@
 <sub>성능 수치는 모두 로컬 환경에서 측정한 결과입니다. 조건과 방법은 각 측정 기록에 있습니다.</sub>
 
 </details>
+
+<br>
+
+## 📒 공부 기록
+
+| | 기록 | 내용 |
+|:---:|:---|:---|
+| ☁️ | **[AWS 클라우드 기반 DevOps 수업 필기](https://www.notion.so/4386b4bb87dd81b3986cedd954fd82fe)** | 2025.06.09 ~ 2026.01.09 · 103일 수업 필기를 기술 19개로 나눠 날짜순 정리<br>`HTML/CSS/JS` `Java` `Oracle` `JSP` `Spring` `React` `JPA` `AWS` `Docker` `CI/CD` |
 
 <br>
 
